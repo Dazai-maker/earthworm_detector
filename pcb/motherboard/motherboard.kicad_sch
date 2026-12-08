@@ -19893,7 +19893,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 201.93 145.288 0)
 			(effects
 				(font
@@ -19962,7 +19962,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 65.7352 295.91 0)
 			(effects
 				(font
@@ -20031,7 +20031,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 218.1352 106.68 0)
 			(effects
 				(font
@@ -20226,7 +20226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 209.2452 106.68 0)
 			(effects
 				(font
@@ -20295,7 +20295,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 106.3752 50.8 0)
 			(effects
 				(font
@@ -20363,7 +20363,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_HDMI:HDMI_A_Contact_Technology_HDMI-19APL2_Horizontal"
 			(at 74.93 40.005 0)
 			(effects
 				(font
@@ -20487,7 +20487,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_C26-LF_D2.1mm_L6.5mm_Horizontal"
 			(at 524.51 223.52 0)
 			(effects
 				(font
@@ -20622,7 +20622,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 84.7852 209.55 0)
 			(effects
 				(font
@@ -20820,7 +20820,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
 			(at 153.67 49.53 0)
 			(effects
 				(font
@@ -20883,7 +20883,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 240.9952 156.21 0)
 			(effects
 				(font
@@ -20952,7 +20952,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 83.5152 320.04 0)
 			(effects
 				(font
@@ -21021,7 +21021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 229.5652 106.68 0)
 			(effects
 				(font
@@ -21232,7 +21232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 240.9952 133.35 0)
 			(effects
 				(font
@@ -21301,7 +21301,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 209.2452 133.35 0)
 			(effects
 				(font
@@ -21371,7 +21371,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0805"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 105.41 265.43 0)
 			(effects
 				(font
@@ -21682,7 +21682,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 175.26 314.96 0)
 			(effects
 				(font
@@ -21777,7 +21777,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 488.95 66.04 0)
 			(effects
 				(font
@@ -21847,7 +21847,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 353.06 127 0)
 			(effects
 				(font
@@ -22137,7 +22137,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 218.1352 156.21 0)
 			(effects
 				(font
@@ -22283,7 +22283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 134.3152 295.91 0)
 			(effects
 				(font
@@ -22418,7 +22418,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 401.0152 328.93 0)
 			(effects
 				(font
@@ -22488,7 +22488,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
 			(at 153.67 33.02 0)
 			(effects
 				(font
@@ -22551,7 +22551,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0805"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 74.93 256.54 0)
 			(effects
 				(font
@@ -22747,7 +22747,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0603"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 181.61 308.61 0)
 			(effects
 				(font
@@ -22865,7 +22865,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0603"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 538.48 232.1052 0)
 			(effects
 				(font
@@ -23059,7 +23059,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 54.3052 295.91 0)
 			(effects
 				(font
@@ -23283,7 +23283,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 201.93 122.428 0)
 			(effects
 				(font
@@ -23352,7 +23352,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 129.2352 320.04 0)
 			(effects
 				(font
@@ -23421,7 +23421,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 111.4552 295.91 0)
 			(effects
 				(font
@@ -23490,7 +23490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 72.0852 320.04 0)
 			(effects
 				(font
@@ -23560,7 +23560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0603"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 342.9 255.27 0)
 			(effects
 				(font
@@ -23755,7 +23755,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 240.9952 106.68 0)
 			(effects
 				(font
@@ -23824,7 +23824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 252.4252 106.68 0)
 			(effects
 				(font
@@ -24032,7 +24032,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0603"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 154.94 308.61 0)
 			(effects
 				(font
@@ -25063,7 +25063,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 209.2452 156.21 0)
 			(effects
 				(font
@@ -25132,7 +25132,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 148.59 314.96 0)
 			(effects
 				(font
@@ -25228,7 +25228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 49.2252 320.04 0)
 			(effects
 				(font
@@ -25422,7 +25422,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 229.5652 156.21 0)
 			(effects
 				(font
@@ -25491,7 +25491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 140.6652 320.04 0)
 			(effects
 				(font
@@ -25637,7 +25637,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 37.7952 320.04 0)
 			(effects
 				(font
@@ -25706,7 +25706,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 390.8552 328.93 0)
 			(effects
 				(font
@@ -25775,7 +25775,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Connector:Pins_2x10_1.27mm_TH"
 			(at 132.08 364.49 0)
 			(effects
 				(font
@@ -25891,7 +25891,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 201.93 95.758 0)
 			(effects
 				(font
@@ -25960,7 +25960,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 229.5652 133.35 0)
 			(effects
 				(font
@@ -26155,7 +26155,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 117.8052 320.04 0)
 			(effects
 				(font
@@ -26301,7 +26301,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Resistor:R_0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 509.27 166.37 0)
 			(effects
 				(font
@@ -26496,7 +26496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 77.1652 295.91 0)
 			(effects
 				(font
@@ -26565,7 +26565,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 252.4252 156.21 0)
 			(effects
 				(font
@@ -26634,7 +26634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 106.3752 320.04 0)
 			(effects
 				(font
@@ -26703,7 +26703,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 60.6552 320.04 0)
 			(effects
 				(font
@@ -26772,7 +26772,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 122.8852 295.91 0)
 			(effects
 				(font
@@ -26913,7 +26913,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0603_1608Metric"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 363.22 127 0)
 			(effects
 				(font
@@ -27009,7 +27009,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Resistor:R_0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 516.89 163.83 0)
 			(effects
 				(font
@@ -27126,7 +27126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0603"
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 538.48 220.6752 0)
 			(effects
 				(font
@@ -27369,7 +27369,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 218.1352 133.35 0)
 			(effects
 				(font
@@ -27439,7 +27439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Connector:Pins_1x06_2.54mm_TH_SWD"
 			(at 49.53 354.33 0)
 			(effects
 				(font
@@ -27520,7 +27520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 88.5952 295.91 0)
 			(effects
 				(font
@@ -27590,7 +27590,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "4ms_Connector:Pins_1x08_2.54mm_TH"
+		(property "Footprint" "PCM_4ms_Connector:Pins_1x08_2.54mm_TH"
 			(at 93.98 342.265 0)
 			(effects
 				(font
@@ -27890,7 +27890,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 252.4252 133.35 0)
 			(effects
 				(font
@@ -27960,7 +27960,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
 			(at 153.67 25.4 0)
 			(effects
 				(font
@@ -28023,7 +28023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 94.9452 320.04 0)
 			(effects
 				(font
@@ -28092,7 +28092,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 42.8752 295.91 0)
 			(effects
 				(font
@@ -28161,7 +28161,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
 			(at 100.0252 295.91 0)
 			(effects
 				(font
@@ -28231,7 +28231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
 			(at 153.67 41.91 0)
 			(effects
 				(font
