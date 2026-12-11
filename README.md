@@ -1,8 +1,9 @@
 # earthworm_detector
 
-Objectifs
+**Objectifs
+**
 
-Faire un radar à vers de terre
+**Bibliographie** :
 
-Bibliographie
+
 
