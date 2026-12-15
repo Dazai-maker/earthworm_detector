@@ -1,0 +1,324 @@
+(footprint "Jack_6.35mm_Neutrik_NRJ4HF_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Slim Jacks, 6.35mm (1/4in) mono jack, switched, fully threaded nose, https://www.neutrik.com/en/product/nrj4hf")
+	(tags "neutrik jack slim")
+	(property "Reference" "REF**"
+		(at -10.73 10.6 90)
+		(layer "F.SilkS")
+		(uuid "8adba608-264e-4657-9163-4543a02879f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Jack_6.35mm_Neutrik_NRJ4HF_Horizontal"
+		(at 7.77 10.6 90)
+		(layer "F.Fab")
+		(uuid "420b67ee-cbba-46e2-8044-c5c6f25c531d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5ec9643-03b4-4088-9569-9fa78457fe4a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33fd8552-a3f9-4f09-acaf-80677eeef9b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.44 -0.12)
+		(end 6.55 -0.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6602cb91-7478-4618-900b-df4a0fbd57b9")
+	)
+	(fp_line
+		(start -9.44 24.42)
+		(end -9.44 -0.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d6085844-ced7-4824-ac15-d4b7297ec236")
+	)
+	(fp_line
+		(start -5.62 -9.02)
+		(end -5.62 -0.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71323367-f6d9-4ab0-bc23-f6061cd76939")
+	)
+	(fp_line
+		(start 5.62 -9.02)
+		(end -5.62 -9.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c86b123-8cf0-4148-abdb-069371effc46")
+	)
+	(fp_line
+		(start 5.62 -9.02)
+		(end 5.62 -0.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b4f487c4-d60d-4f51-8c7f-c802018e0a3f")
+	)
+	(fp_line
+		(start 6.55 24.42)
+		(end -9.44 24.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "22a21207-ea10-4017-af07-9cb3514fadce")
+	)
+	(fp_line
+		(start 6.55 24.42)
+		(end 6.55 -0.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1ec5816-b3ab-4845-94f9-881bed397557")
+	)
+	(fp_line
+		(start -9.32 0)
+		(end 6.43 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "cfb37af6-c7da-4617-ba7c-481b93f13853")
+	)
+	(fp_line
+		(start -9.82 -9.4)
+		(end -9.82 24.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a7011126-2587-4866-be63-0cdd1c654e3c")
+	)
+	(fp_line
+		(start 6.93 -9.4)
+		(end -9.82 -9.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4d8066a6-2a4e-4c0c-aa0e-1541bf5c527d")
+	)
+	(fp_line
+		(start 6.93 24.8)
+		(end -9.82 24.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5e8eb2e6-4e3b-4fab-a8aa-2264db754684")
+	)
+	(fp_line
+		(start 6.93 24.8)
+		(end 6.93 -9.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "84151ab4-dcc4-414b-83f3-99ddd1ff2f34")
+	)
+	(fp_line
+		(start -9.32 0)
+		(end 6.43 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b9a04de5-8173-4b5d-a7f4-c9ddda9e8e0f")
+	)
+	(fp_line
+		(start -9.32 24.3)
+		(end -9.32 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "68eb7b58-a956-4506-9dbc-0da3ecd50f34")
+	)
+	(fp_line
+		(start -5.5 -8.9)
+		(end -5.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f508c98b-b60e-4a7a-8dc9-d39686503767")
+	)
+	(fp_line
+		(start 5.5 -8.9)
+		(end -5.5 -8.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a82f968c-f58d-40ca-bd63-084d732f710c")
+	)
+	(fp_line
+		(start 5.5 0)
+		(end 5.5 -8.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e346c45a-c833-4cc4-961b-0a3349b4bcaa")
+	)
+	(fp_line
+		(start 6.43 0)
+		(end 6.43 24.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0899a6ff-b3f0-4cc4-bf65-abcbf10e4f40")
+	)
+	(fp_line
+		(start 6.43 24.3)
+		(end -9.32 24.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cb25b70b-2e94-4013-8dd8-df13becb6f43")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.515 10.6 90)
+		(layer "F.Fab")
+		(uuid "0d5cb4f9-1ab0-4814-bdde-04becdb89219")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -7.23 7.45 90)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "dc8bcb7d-df65-4449-b527-56ab4487c661")
+	)
+	(pad "" np_thru_hole circle
+		(at -5.1 13.8 90)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "41ebd5fa-7d42-412b-bf56-151456fc9bf7")
+	)
+	(pad "" np_thru_hole circle
+		(at 4.2 7.45 90)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "f8712047-a5ea-47fe-b108-c43a7802c8d0")
+	)
+	(pad "S" thru_hole circle
+		(at -7.23 4.25 90)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b35755a4-535d-4c30-8706-1c8ff667daa9")
+	)
+	(pad "SN" thru_hole circle
+		(at 4.2 4.25 90)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "78e9124d-d51b-4409-b6b3-b0efcc85efbf")
+	)
+	(pad "T" thru_hole circle
+		(at -7.23 16.95 90)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c4b7ef83-0590-43ea-b39a-d0ae1db72b02")
+	)
+	(pad "TN" thru_hole circle
+		(at 4.2 16.95 90)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "58e0b684-ccea-4e5f-b036-14dcebd85f94")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_4MS_LIBS}/3dmodels/Jack.3dshapes/nrj4hf-2.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)
